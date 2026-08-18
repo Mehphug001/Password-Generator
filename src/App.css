@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding-top: 80px;
+}
+
+.box {
+  width: 950px;
+  padding: 28px 32px;
+  background-color: #1d1d1d;
+  border-radius: 15px;
+}
+
+.password-row {
+  display: flex;
+  width: 100%;
+}
+
+.password-row input[type="text"] {
+  flex: 1;
+  height: 75px;
+  padding: 0 20px;
+  font-size: 30px;
+  border: 1px solid #555;
+  border-radius: 15px 0 0 15px;
+  outline: none;
+  color: orange;
+}
+
+.password-row button {
+  width: 130px;
+  border: none;
+  border-radius: 0 15px 15px 0;
+  background-color: #0099ff;
+  color: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.controls input[type="range"] {
+  width: 220px;
+  accent-color: #0099ff;
+}
+
+.controls span,
+.controls label {
+  color: orange;
+  font-size: 24px;
+  white-space: nowrap;
+}
+
+.controls label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.controls input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #0099ff;
+}
